@@ -1,1 +1,1 @@
-Welcome to the bridge-crossings wiki!
+![](https://github.com/oliviadodge/bridge-crossings/blob/master/screenshots/Mobile%20Phone/Samsung%20Galaxy%20S5%20Mini%20-%20Crossing%20detail%20view.png)
